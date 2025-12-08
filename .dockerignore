@@ -1,0 +1,7 @@
+__pycache__
+.git
+.env
+k8s/
+git_push.sh
+venv/
+*.pyc
